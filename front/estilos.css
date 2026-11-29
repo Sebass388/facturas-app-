@@ -1,0 +1,25 @@
+/* =============================================================
+   estilos.css: los POCOS estilos propios del frontend de facturas
+   Todo lo demas (grilla, formulario, tabla, botones, mensajes y
+   responsive) lo hace Bootstrap, que se carga desde la nube.
+   Este archivo va DESPUES de Bootstrap en index.html, para que
+   estas reglas se apliquen encima de las de Bootstrap.
+   Ninguna de estas reglas depende del tamano de la pantalla:
+   por eso no necesitan responsive.
+   ============================================================= */
+ 
+/* El nombre de la aplicacion en la barra: un poco mas grueso */
+.navbar-brand {
+    font-weight: 700;          /* 700 = negrita */
+}
+ 
+/* La columna del codigo: letra de ancho fijo, como en una factura */
+.codigo {
+    font-family: Consolas, monospace;   /* monospace = todas las letras del mismo ancho */
+}
+ 
+/* El valor del inventario: resaltado, porque lo calcula la API */
+.valor-inventario {
+    font-weight: 600;          /* semi-negrita */
+    color: #0B5394;            /* azul oscuro */
+}
