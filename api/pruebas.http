@@ -60,3 +60,18 @@ Content-Type: application/json
  
 ### 9. Eliminar el PR009 (204)
 DELETE http://localhost:3001/api/productos/PR009
+
+### 10. Crear un pedido (201)
+POST http://localhost:3001/api/pedidos
+Content-Type: application/json
+
+{ "codigoproducto": "PR004", "cantidad": 2 }
+
+### 11. ERROR 400: cantidad invalida
+POST http://localhost:3001/api/pedidos
+Content-Type: application/json
+
+{ "codigoproducto": "PR004", "cantidad": 0 }
+
+### 12. Listar pedidos (200)
+GET http://localhost:3001/api/pedidos

@@ -12,6 +12,7 @@ import cors from "cors";
 // La capa de rutas
 import productoRutas from "./rutas/productoRutas.js";
  
+import pedidoRutas from "./rutas/pedidoRutas.js";
 // El puerto: el "numero de puerta" por donde la API recibe peticiones
 const PUERTO = 3001;
  
@@ -31,6 +32,8 @@ app.get("/", (req, res) => {
  
 // Conecta las rutas de productos debajo de /api/productos
 app.use("/api/productos", productoRutas);
+
+app.use("/api/pedidos", pedidoRutas);
  
 // Si ninguna ruta coincide: 404 en JSON
 app.use((req, res) => {

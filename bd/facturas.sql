@@ -8,6 +8,7 @@
  
 -- Si la tabla ya existe, la borra: asi el script se puede ejecutar
 -- muchas veces y siempre deja la base como nueva
+DROP TABLE IF EXISTS pedido;
 DROP TABLE IF EXISTS producto;
  
 -- La tabla producto: una fila por cada producto que se vende
@@ -28,3 +29,11 @@ INSERT INTO producto (codigo, nombre, stock, valorunitario) VALUES
 ('PR006', 'Auriculares Sony WH-CH510', 23, 240000),
 ('PR007', 'Tablet Samsung Tab A9', 15, 950000),
 ('PR008', 'Disco Duro Seagate 1TB', 32, 280000);
+
+CREATE TABLE pedido (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ codigoproducto TEXT NOT NULL,
+ cantidad INTEGER NOT NULL,
+ total REAL NOT NULL,
+ fecha TEXT NOT NULL
+);
