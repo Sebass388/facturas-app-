@@ -1,12 +1,15 @@
 {
-  "name": "facturas-front",
-  "version": "1.0.0",
-  "description": "Frontend de facturas: sirve index.html, estilos.css y app.js en http://localhost:3000",
-  "type": "module",
+  "name": "front",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "start": "node servidor.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
   }
 }
